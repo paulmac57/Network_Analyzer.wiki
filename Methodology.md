@@ -15,8 +15,8 @@ The Raspberry Pi’s user base and stability are important considerations when c
 <p>The Raspberry Pi processor compares favourably to an Intel 300Mhz Pentium 2 processor whilst the GPU is capable of 1 Gpixel/s or 24 GFlops and whilst it is envisioned that that the graphical application will not require Xbox gaming standard graphical capabilities it is nonetheless comforting to note that the performance is their if needed.  The Broadcom BCM2837 incorporating quad core 64bit ARM 1.2 Ghz Cortex processors with a VideoCore IV graphics processor will be well suited to the task. </p>
 <p>
 
-A 7” Capacitive Touchscreen device is also available that utilises the Pi’s Display Serial interface (DSI) port and this will fit nicely into a separately sourced casing. </p>
-<p>
+A 7” Capacitive Touchscreen device is also available that utilises the Pi’s Display Serial interface (DSI) port and this will fit nicely into a separately sourced casing. 
+
 ![Mobile Screens](https://icloud9.co.uk/wp-content/uploads/2018/04/pi2.png)
 
 The Raspbery PI Foundation (2016) details the specification of the RPI3 showing an important addition on earlier models in the addition of a wireless interface which will be useful should there prove to be a need to test a network across a wireless connection or carry out a wireless heat-map survey. Magpi (2016) state that a chip antenna for the wireless and Bluetooth signals is soldered directly to the board and report that this will be easily able to pickup wireless and Bluetooth signals even through walls.</p>
