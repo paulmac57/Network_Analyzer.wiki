@@ -1,0 +1,28 @@
+### Hardware 
+<p>Cisco (2010) state that Network Analyzer’s perform many functions such as filtering traffic that meets certain criteria, time stamping that data, showing protocol layers in an easily readable form, generating frames onto the network and may even be able to diagnose and solve network problems. Network Monitors on the other hand track packets crossing a network whilst providing an accurate picture of network activity at that moment and can also provide a historical record of network activity. The data from network monitors can be used to create profiles of LAN traffic, locate traffic overloads, help to plan for network expansion, detect intruders, establish a baseline performance and distribute traffic more efficiently.</p>
+<p>The primary function of the envisioned device will be the configuration of Cisco Routers and Switches whilst any analysis and monitoring functions will be of secondary concern.
+The first choice in building this device will be the choice of hardware. Recent developments in single board computers (SBC) have produced a plethora of competitors vying for the new markets that have been created as a result. Raspberry Pi is the obvious SBC that comes to mind. The latest version is Raspberry PI 3 (RPI3) (see Figure 7) and according to the Raspberry PI Foundation  (2016)  it has a 1.2Ghz 64bit quad core ARMv8 Processor with 1GB RAM, wireless LAN, Ethernet port, USB ports, Camera Interface, display interface and 3d graphics core.  Martindale (2016) argues that ODROID-C2 has twice the memory and a faster processor although it costs 25% more.  The ODROID-C2 also lacks a wireless port and concerns regarding a smaller user community than that of the Raspberry PI means that it is likely that the ODROID-C2 will be less popular.</p>
+<p>Shah (2016) reports that the Pine64 is similar in specifications to the PI 3 but less expensive. However, in order to purchase the Pine64 version that comes with a wireless interface the price increases to that similar to the RPI3. The Pine 64 has a graphics processor capable of rendering 4k video compared to the 1080P resolution of the Raspberry PI. Shah also reports many complaints in the early days of shipping. A quick check on the Pine64 forums (2016) shows that these complaints have not abated recently whilst 4k graphics are not a requirement for a network configuration tool.
+Williams (2016) regards the UDOO as a more expensive, albeit more powerful, competitor to the Raspberry Pi 3, boasting up to 10x the CPU power with the benefits that it can run Windows, Android, and Linux.  It is based on a 64 bit x86 Intel processor, up to 8GB RAM, network port and optional wireless interface.  This would be a good candidate for the proposed device however like the Pine64 there is a similar malcontent on the UDOO forums (2016) regarding late shipping.</p>
+<p>
+
+There are many more SBC solutions, some such as the C.H.I.P (2016) which is a complete new design and others built on top of the renowned Raspberry Pi such as the Banana Pi however many of these boards have used Kickstarter in order to provide financial backing for these products and in almost all cases there seems to be delivery, technical or legal issues surrounding the projects.</p>
+<p>
+The Raspberry Pi’s user base and stability are important considerations when choosing an SBC for this project. The Raspberry Pi is well supported, well documented and according to the Raspberry Pi Foundation (2016)  has shipped over 5 million units which mean its stability is fairly assured. (see Figure 7) Besides supporting Linux, RISC and Ubuntu Operating Systems, Microsoft (2016) have recently released a version of Windows 10 named IOT core which can run on the RPI 3. 
+
+![Raspberry Pi](https://icloud9.co.uk/wp-content/uploads/2018/04/pi.jpg)
+
+<p>The Raspberry Pi processor compares favourably to an Intel 300Mhz Pentium 2 processor whilst the GPU is capable of 1 Gpixel/s or 24 GFlops and whilst it is envisioned that that the graphical application will not require Xbox gaming standard graphical capabilities it is nonetheless comforting to note that the performance is their if needed.  The Broadcom BCM2837 incorporating quad core 64bit ARM 1.2 Ghz Cortex processors with a VideoCore IV graphics processor will be well suited to the task. </p>
+<p>
+
+A 7” Capacitive Touchscreen device is also available that utilises the Pi’s Display Serial interface (DSI) port and this will fit nicely into a separately sourced casing. </p>
+<p>
+![Mobile Screens](https://icloud9.co.uk/wp-content/uploads/2018/04/pi2.png)
+
+The Raspbery PI Foundation (2016) details the specification of the RPI3 showing an important addition on earlier models in the addition of a wireless interface which will be useful should there prove to be a need to test a network across a wireless connection or carry out a wireless heat-map survey. Magpi (2016) state that a chip antenna for the wireless and Bluetooth signals is soldered directly to the board and report that this will be easily able to pickup wireless and Bluetooth signals even through walls.</p>
+<p>
+The RPI 3 also has a Standard network interface and a Bluetooth interface allowing its connection to wired networks and Bluetooth devices. The RPI3 has a camera interface (CSI) and a possible addition to the device could be a camera to help with documentation. A display Interface (DSI) will provide a ribbon cable connection to a touchscreen 1080p display 
+Therefore, in conclusion the obvious choice for the device will utilise a Raspberry PI 3 Model B SBC, a 7” touchscreen display and a Smart Pi Touch case. </p>
+
+
+
