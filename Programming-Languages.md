@@ -1,0 +1,1 @@
+GlassDoor (2015) recently published a report on the most in-demand jobs, half of which are in Tech and programming. The languages rated in the top 10 include SQL, Java, C#, C++, Python and PHP.  
